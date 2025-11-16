@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Git Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      width: 500px;
+      padding: 40px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Logo centrado arriba */
+    .logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .logo img {
+      width: 80px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .logo h1 {
+      font-size: 48px;
+      font-weight: bold;
+      margin: 0;
+      color: #000;
+    }
+
+    /* Fila con los dos campos */
+    .fields {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      margin-bottom: 30px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    label {
+      font-weight: bold;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 180px;
+      padding: 8px;
+      font-size: 15px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+    }
+
+    /* Botón centrado */
+    button {
+      background: #e0e6eb;
+      border: 1px solid #999;
+      border-radius: 20px;
+      padding: 10px 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #d6dde3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Logo de Git -->
+    <div class="logo">
+      <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="Git logo">
+      <h1>git</h1>
+    </div>
+
+    <!-- Campos de entrada -->
+    <div class="fields">
+      <div class="field">
+        <label for="pwd">Password:</label>
+        <input type="password" id="pwd" value="********">
+      </div>
+      <div class="field">
+        <label for="user">User Name:</label>
+        <input type="text" id="user" value="ericnch13">
+      </div>
+    </div>
+
+    <!-- Botón -->
+    <button type="submit">Submit</button>
+  </div>
+</body>
+</html>
